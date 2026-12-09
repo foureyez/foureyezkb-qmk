@@ -468,7 +468,7 @@ format-and-pytest:
 	RUNTIME=docker ./util/docker_cmd.sh qmk pytest
 
 tbkmini:
-	qmk flash -kb tbkmini --keymap default
+	qmk flash -kb foureyez/tbkmini --keymap default
 
 scylla:
-	qmk flash -kb scylla --keymap default
+	qmk flash -kb foureyez/scylla --keymap default
